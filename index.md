@@ -30,7 +30,7 @@ The scope spans arm manipulation and mobile manipulation, including work with St
 {: #chapters-and-topics }
 
 - **Foundations:** [Kinematics]({% link docs/Kinematics/index.md %}), [Dynamics]({% link docs/Dynamics/index.md %}), and [Control]({% link docs/Control/index.md %}) describe robot motion, forces, and feedback.
-- **Perception & Navigation:** [Computer Vision]({% link docs/Perception/index.md %}), [SLAM]({% link docs/SLAM/index.md %}), [Motion Planning]({% link docs/Motion_Planning/index.md %}), and [Navigation]({% link docs/Navigation/index.md %}) connect sensing and state estimation to movement through the environment.
+- **Perception & Navigation:** [Computer Vision]({% link docs/Perception/index.md %}), [Navigation]({% link docs/Navigation/index.md %}), [SLAM]({% link docs/SLAM/index.md %}), and [Motion Planning]({% link docs/Motion_Planning/index.md %}) connect sensing and state estimation to movement through the environment.
 - **Manipulation:** [Grasping]({% link docs/Grasping/index.md %}) and [Visual Servoing]({% link docs/Visual_Servoing/index.md %}) cover grasp selection and motion guided by visual feedback.
 - **Robot Learning:** [Imitation Learning]({% link docs/Imitation_Learning/index.md %}), [Reinforcement Learning]({% link docs/Reinforcement_Learning/index.md %}), and [VLA]({% link docs/VLA/index.md %}) explore learning robot behavior from demonstrations, interaction, and visual and language inputs.
 - **Practice:** [Stretch]({% link docs/Stretch/index.md %}) and [Piper]({% link docs/Piper/index.md %}) connect these concepts to robot platforms and practical projects.

@@ -1,7 +1,7 @@
 ---
 title: Occupancy Grids & Costmaps
 parent: Navigation
-nav_order: 1
+nav_order: 2
 ---
 
 # Occupancy Grids & Costmaps
